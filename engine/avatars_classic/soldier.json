@@ -1,0 +1,17 @@
+{
+  "name": "soldier",
+  "role": "army soldier (giant_crush)",
+  "height": 1.15,
+  "body_colors": {
+    "head": "#E0AC86",
+    "torso": "#E0AC86",
+    "left_arm": "#E0AC86",
+    "right_arm": "#E0AC86",
+    "left_leg": "#E0AC86",
+    "right_leg": "#E0AC86"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [],
+  "shirt": "assets/outfits/soldier_shirt.png",
+  "pants": "assets/outfits/soldier_pants.png"
+}
