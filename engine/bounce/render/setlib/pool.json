@@ -1,0 +1,9 @@
+{
+  "use": "school swimming pool, outdoor pool, swimming, splash, landing in water, pool deck",
+  "look": "cine_day",
+  "surface": "concrete",
+  "ambience": null,
+  "stage": [-16, -18, 16, 8],
+  "lanes": [],
+  "spots": [[-18, 4, 150], [18, 4, 210]]
+}
