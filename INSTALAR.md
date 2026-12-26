@@ -1,12 +1,14 @@
-# Instalar o kit completo
+# Instalar FacelessKit completo
 
-Esta skill foi criada por Tholq.
+Criada por Tholq.
 
-## No repo
-- SKILL.md, APP.md, PRODUCAO.md, TUTORIAL-CHAVE.md
-- engine/ scripts e receitas de personagens da Town Story
-- skills/ make-town-video, new-character, setup, town-story-scripts
-- rostos/make_classic_faces.py gera rostos de expressao
+## O que ja esta no repo
+- `engine/bounce/` pipeline de render completo (core, moves, render, setlib, camera, scenes, tools)
+- `engine/assets/roblox_parts.json`, receitas `engine/avatars_classic/` e `engine/avatars/`, outfits, licencas
+- `engine/examples/` roteiros/planos do demo
+- skills, APP.md, PRODUCAO.md, TUTORIAL-CHAVE.md, rostos gerador
 
-## Nao cabe no GitHub
-Assets pesados (~100MB: texturas, modelos 3D, sons, videos de exemplo) nao sobem. O agente instala dependencias na nuvem (Blender 5.x, Python, ffmpeg), cria a chave do Roblox pelo TUTORIAL-CHAVE.md (chave do proprio usuario em keys.env local, nunca no chat), baixa personagens uma vez com ela, gera os rostos e abre a telinha (APP.md).
+## Assets binarios pesados (baixar/gerar na instalacao)
+Nao cabem no push do GitHub: texturas 52MB, modelos Sketchfab 37MB, sfx 3.5MB, rostos PNG 1.4MB, fontes, video demo 9.6MB, clips demo.
+O agente deve, na nuvem ou local, instalar dependencias (Python, Blender 5.x, ffmpeg) e rodar o setup da engine com a chave Roblox do proprio usuario (ver TUTORIAL-CHAVE.md, nunca no chat) para baixar personagens/pecas uma vez, gerar rostos com rostos/make_classic_faces.py e baixar texturas/modelos/sons das licencas em engine/assets/textures/LICENSES.md, engine/assets/sketchfab/CREDITS.txt e engine/assets/sfx/LICENSES.md.
+Nunca usar render substituto 2D/PIL: Roblox sempre Town Story Engine. Se faltar asset, baixar/gerar ou reportar erro exato.
