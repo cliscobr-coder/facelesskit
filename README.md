@@ -29,3 +29,5 @@ App/skill de templates para criar Shorts de história em estilo **Roblox** e **M
 > Para gerar no estilo Roblox, configure a engine de produção local indicada na `SKILL.md` com as suas próprias chaves e caminhos — nunca compartilhe suas chaves.
 
 Veja `SKILL.md` para as instruções completas do agente.
+
+Arquivos do kit: `SKILL.md` (instruções do agente), `APP.md` (especificação completa da telinha) e `PRODUCAO.md` (produção na nuvem/local e regras).

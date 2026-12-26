@@ -61,3 +61,5 @@ Durante a produção, o agente reporta o avanço real para o app a cada avanço 
 
 ## Nuvem (celular, sem PC)
 Quando gerar na nuvem, o agente instala as dependências automaticamente antes de produzir: Python, Blender, ffmpeg, pacotes da engine Town Story e a própria engine, sem pedir pro usuário instalar nada. Se algo não instalar, relatar o erro exato. Nunca pedir senha/chave no chat.
+
+Veja `APP.md` (especificação da telinha) e `PRODUCAO.md` (regras de produção e nuvem).
