@@ -1,0 +1,19 @@
+{
+  "name": "crush",
+  "role": "the giant crush",
+  "height": 1.0,
+  "body_colors": {
+    "head": "#CC8E69",
+    "torso": "#CC8E69",
+    "left_arm": "#CC8E69",
+    "right_arm": "#CC8E69",
+    "left_leg": "#CC8E69",
+    "right_leg": "#CC8E69"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    123505632362592
+  ],
+  "shirt": 110459394750182,
+  "pants": 2812532559
+}

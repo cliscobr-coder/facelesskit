@@ -1,0 +1,19 @@
+{
+  "name": "pondboy",
+  "role": "the boy who cleans the pond",
+  "height": 1.0,
+  "body_colors": {
+    "head": "#8D5A3B",
+    "torso": "#8D5A3B",
+    "left_arm": "#8D5A3B",
+    "right_arm": "#8D5A3B",
+    "left_leg": "#8D5A3B",
+    "right_leg": "#8D5A3B"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    78195816190825
+  ],
+  "shirt": "assets/outfits/pondboy_shirt.png",
+  "pants": "assets/outfits/pondboy_pants.png"
+}

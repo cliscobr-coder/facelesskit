@@ -1,0 +1,17 @@
+{
+  "name": "dummy",
+  "role": "crash test dummy",
+  "height": 1.0,
+  "body_colors": {
+    "head": "#F2C420",
+    "torso": "#F2C420",
+    "left_arm": "#F2C420",
+    "right_arm": "#F2C420",
+    "left_leg": "#F2C420",
+    "right_leg": "#F2C420"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [],
+  "shirt": "assets/outfits/dummy/shirt.png",
+  "pants": "assets/outfits/dummy/pants.png"
+}

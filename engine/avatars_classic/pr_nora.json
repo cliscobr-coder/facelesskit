@@ -1,0 +1,19 @@
+{
+  "name": "pr_nora",
+  "role": "a visiting prince",
+  "height": 1.05,
+  "body_colors": {
+    "head": "#EDBE98",
+    "torso": "#EDBE98",
+    "left_arm": "#EDBE98",
+    "right_arm": "#EDBE98",
+    "left_leg": "#EDBE98",
+    "right_leg": "#EDBE98"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    10154313766
+  ],
+  "shirt": "assets/outfits/prince_green_shirt.png",
+  "pants": "assets/outfits/prince_green_pants.png"
+}

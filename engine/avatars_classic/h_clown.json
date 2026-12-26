@@ -1,0 +1,19 @@
+{
+  "name": "h_clown",
+  "role": "party clown (the hush)",
+  "height": 1.15,
+  "body_colors": {
+    "head": "#F4F4F4",
+    "torso": "#F4F4F4",
+    "left_arm": "#F4F4F4",
+    "right_arm": "#F4F4F4",
+    "left_leg": "#F4F4F4",
+    "right_leg": "#F4F4F4"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    71242032892085
+  ],
+  "shirt": "assets/outfits/popstar_shirt.png",
+  "pants": "assets/outfits/witch_pants.png"
+}

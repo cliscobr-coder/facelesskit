@@ -1,0 +1,19 @@
+{
+  "name": "pr_ben",
+  "role": "a visiting prince",
+  "height": 1.05,
+  "body_colors": {
+    "head": "#E0AC86",
+    "torso": "#E0AC86",
+    "left_arm": "#E0AC86",
+    "right_arm": "#E0AC86",
+    "left_leg": "#E0AC86",
+    "right_leg": "#E0AC86"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    119537025570923
+  ],
+  "shirt": "assets/outfits/prince_green_shirt.png",
+  "pants": "assets/outfits/prince_green_pants.png"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "pr_skye",
+  "role": "a visiting prince",
+  "height": 1.05,
+  "body_colors": {
+    "head": "#EDBE98",
+    "torso": "#EDBE98",
+    "left_arm": "#EDBE98",
+    "right_arm": "#EDBE98",
+    "left_leg": "#EDBE98",
+    "right_leg": "#EDBE98"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    5645317235,
+    13395037201
+  ],
+  "shirt": "assets/outfits/prince_red_shirt.png",
+  "pants": "assets/outfits/prince_red_pants.png"
+}
