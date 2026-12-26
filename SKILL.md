@@ -58,3 +58,6 @@ Durante a produção, o agente reporta o avanço real para o app a cada avanço 
 - O app mostra banner "Produzindo agora", porcentagem, barra animada, etapa e há quanto tempo atualizou.
 - Analisar de 10 em 10 minutos se travou; se ficar mais de 10 minutos sem atualização, alertar o usuário.
 - Ao terminar, reportar 100% e abrir/mostrar o FacelessKit com o resultado.
+
+## Nuvem (celular, sem PC)
+Quando gerar na nuvem, o agente instala as dependências automaticamente antes de produzir: Python, Blender, ffmpeg, pacotes da engine Town Story e a própria engine, sem pedir pro usuário instalar nada. Se algo não instalar, relatar o erro exato. Nunca pedir senha/chave no chat.
