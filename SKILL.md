@@ -14,13 +14,14 @@ Quando o usuário disser `/facelesskit` ou pedir o app: abrir o Space `facelessk
 1. Clone o repositório: `git clone https://github.com/cliscobr-coder/facelesskit`
 2. Copie a pasta para as suas skills (ex.: `~/.claude/skills/facelesskit` ou `~/workspace/custom-skills/facelesskit`).
 3. Reinicie ou abra de novo o agente para carregar a skill.
-4. Chame `/facelesskit` para abrir o app.
-5. Escolha o estilo do vídeo: Roblox ou Minecraft.
-6. Escolha o template de história e onde gerar: nuvem ou local.
-7. Escolha protagonista, menina principal e voz (ouça a prévia).
-8. Receba 3 ideias, escolha uma e aprove o roteiro.
-9. Gere o vídeo e acompanhe a porcentagem em tempo real.
-10. Minecraft só gera no local, com a skill `claude-mc-shorts` e Minecraft Java instalado.
+4. **Chave do Roblox (obrigatório pra gerar Roblox, uma vez só):** mostre ao usuário o tutorial `TUTORIAL-CHAVE.md` e guie ele: criar a chave grátis em https://create.roblox.com/dashboard/credentials (Create API Key, nome `town-story-engine`, Access Permissions `legacy-asset`/`manage`, Security → Accepted IP Addresses `0.0.0.0/0`, Save & Generate Key) e colar no arquivo `keys.env`, logo depois de `ROBLOX_API_KEY=`. **Nunca pedir a chave no chat.** Sem ela, o download único dos personagens não acontece e o render para. Se `keys.env` não existir, crie a partir do `keys.example.env` e diga ao usuário onde colar.
+5. Chame `/facelesskit` para abrir o app.
+6. Escolha o estilo do vídeo: Roblox ou Minecraft.
+7. Escolha o template de história e onde gerar: nuvem ou local.
+8. Escolha protagonista, menina principal e voz (ouça a prévia).
+9. Receba 3 ideias, escolha uma e aprove o roteiro.
+10. Gere o vídeo e acompanhe a porcentagem em tempo real.
+11. Minecraft só gera no local, com a skill `claude-mc-shorts` e Minecraft Java instalado.
 
 ## Fluxo do app (ordem das telas)
 
@@ -62,4 +63,4 @@ Durante a produção, o agente reporta o avanço real para o app a cada avanço 
 ## Nuvem (celular, sem PC)
 Quando gerar na nuvem, o agente instala as dependências automaticamente antes de produzir: Python, Blender, ffmpeg, pacotes da engine Town Story e a própria engine, sem pedir pro usuário instalar nada. Se algo não instalar, relatar o erro exato. Nunca pedir senha/chave no chat.
 
-Veja `APP.md` (especificação da telinha) e `PRODUCAO.md` (regras de produção e nuvem).
+Veja `APP.md` (especificação da telinha), `PRODUCAO.md` (regras de produção e nuvem) e `TUTORIAL-CHAVE.md` (criar a chave do Roblox pelo celular, mostrar na instalação).

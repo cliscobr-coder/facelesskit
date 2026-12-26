@@ -22,12 +22,13 @@ App/skill de templates para criar Shorts de história em estilo **Roblox** e **M
    `git clone https://github.com/cliscobr-coder/facelesskit`
 2. Copie a pasta para as suas skills (ex.: `~/.claude/skills/facelesskit` ou `~/workspace/custom-skills/facelesskit`).
 3. Reinicie ou abra de novo o agente para carregar a skill.
-4. Chame `/facelesskit` para abrir o app.
-5. Siga o fluxo: estilo → template → onde gerar → personagens → voz → 3 ideias → aprovar roteiro → gerar o vídeo.
+4. **Crie a chave do Roblox** (grátis, uma vez só, dá pra fazer pelo celular): siga o passo a passo em [`TUTORIAL-CHAVE.md`](TUTORIAL-CHAVE.md) e cole a chave no arquivo `keys.env`, depois de `ROBLOX_API_KEY=`. **Nunca cole a chave no chat.** É ela que faz o download único dos personagens na primeira geração.
+5. Chame `/facelesskit` para abrir o app.
+6. Siga o fluxo: estilo → template → onde gerar → personagens → voz → 3 ideias → aprovar roteiro → gerar o vídeo.
 
 > Para gerar no estilo Minecraft, é preciso a skill `claude-mc-shorts` e o Minecraft Java instalados no PC local.
 > Para gerar no estilo Roblox, configure a engine de produção local indicada na `SKILL.md` com as suas próprias chaves e caminhos — nunca compartilhe suas chaves.
 
 Veja `SKILL.md` para as instruções completas do agente.
 
-Arquivos do kit: `SKILL.md` (instruções do agente), `APP.md` (especificação completa da telinha) e `PRODUCAO.md` (produção na nuvem/local e regras).
+Arquivos do kit: `SKILL.md` (instruções do agente), `APP.md` (especificação completa da telinha), `PRODUCAO.md` (produção na nuvem/local e regras) e `TUTORIAL-CHAVE.md` (como criar a chave do Roblox pelo celular).
