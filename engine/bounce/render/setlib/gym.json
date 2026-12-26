@@ -1,0 +1,9 @@
+{
+  "use": "gym, gym class, dodgeball, talent show, stage, assembly, school show, auditorium, closet",
+  "look": "cine_interior",
+  "surface": "wood",
+  "ambience": null,
+  "stage": [-20, -30, 20, 10],
+  "lanes": [[-24, 14, 24, 14]],
+  "spots": [[-22, -6, 120], [22, -6, 240], [-18, 12, 160], [18, 12, 200]]
+}

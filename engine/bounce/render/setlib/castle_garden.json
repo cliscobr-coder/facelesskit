@@ -1,0 +1,10 @@
+{
+  "use": "castle, princess, prince, royal garden, frog pond, pond, palace, kingdom, back gate, knight",
+  "look": "day",
+  "surface": "grass",
+  "ambience": null,
+  "stage": [-20, -3, 20, 12],
+  "regions": [[[-3, -2, 3, 30], "concrete"]],
+  "lanes": [[-22, 9.5, 22, 9.5]],
+  "spots": [[-16, 4, 30], [16, 4, -30], [-12, -21, 10], [12, -21, -10]]
+}

@@ -1,0 +1,9 @@
+{
+  "use": "beach, sea, ocean, sand, swimming, summer, sunbathing, lifeguard",
+  "look": "cine_day",
+  "surface": "grass",
+  "ambience": null,
+  "stage": [-12, -10, 12, 8],
+  "lanes": [[-40, 10, 40, 10], [-40, -11, 40, -11]],
+  "spots": [[-16, 6, 150], [16, 6, 210]]
+}

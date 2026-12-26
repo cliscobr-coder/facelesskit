@@ -1,0 +1,9 @@
+{
+  "use": "classroom, math class, lesson, desks, teacher, whiteboard, test, homework in class",
+  "look": "cine_interior",
+  "surface": "wood",
+  "ambience": null,
+  "stage": [-12, -9, 12, 6],
+  "lanes": [],
+  "spots": [[-13, 9, 150], [13, 9, 210]]
+}

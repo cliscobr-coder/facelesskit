@@ -1,0 +1,9 @@
+{
+  "use": "football field, stadium, bleachers, grandstand, high school field, game night, crowd in the stands",
+  "look": "cine_day",
+  "surface": "grass",
+  "ambience": null,
+  "stage": [-40, -2, 40, 50],
+  "lanes": [],
+  "spots": [[-50, -4, 150], [50, -4, 210]]
+}
