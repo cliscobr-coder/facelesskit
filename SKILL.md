@@ -64,3 +64,12 @@ Durante a produção, o agente reporta o avanço real para o app a cada avanço 
 Quando gerar na nuvem, o agente instala as dependências automaticamente antes de produzir: Python, Blender, ffmpeg, pacotes da engine Town Story e a própria engine, sem pedir pro usuário instalar nada. Se algo não instalar, relatar o erro exato. Nunca pedir senha/chave no chat.
 
 Veja `APP.md` (especificação da telinha), `PRODUCAO.md` (regras de produção e nuvem) e `TUTORIAL-CHAVE.md` (criar a chave do Roblox pelo celular, mostrar na instalação).
+
+## Rostos reais Roblox por expressão — REGRA: SÓ ESSES
+
+- **Usar SÓ os 120 rostos reais baixados (`real_001` a `real_120`). Nenhum outro pack, nenhum rosto gerado/desenhado.** Se um rosto desses não estiver instalado, baixar/instalar esse mesmo catálogo — nunca substituir por outro.
+- 120 rostos estilo Noob/kawaii de thumbnails oficiais do catálogo Roblox (API pública, assetType 42 FaceAccessory), traços recortados, instalados na engine em `assets/generated/faces/real_*.png` (+ variantes `_m1/_m2/_m3`). Sem comprar, sem chave/cookie; asset pago não baixa publicamente (401), vale o recorte da thumbnail oficial 512x512.
+- Catálogo completo organizado por expressão/momento de uso em `rostos/CATALOGO-ROSTOS.md` (amor 14, tristeza/chorando 30, raiva 3, medo/choque 6, sono 3, vergonha/blush 17, felicidade 7, bobo/engraçado 8, sério/intimidante 4, fofo/neutro kawaii 28), dados em `rostos/instalados.json` (id, nome, criador, categoria, momento, thumbnail oficial).
+- Consultar o catálogo antes de escolher a face da cena e trocar o rosto conforme a expressão do momento — não usar um só o vídeo todo.
+- Uso na cena (nome do arquivo sem `.png`): `a.face(t, "real_051_christmas_noob_face_4")`.
+- Alguns recortes têm borda/moldura do mask ou traço fraco — conferir no frame antes do render final.
